@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Trabajo Curso Desarrollo Mobil</string>
+    <string name="aqu_aparecer_la_informaci_n_nutricional">Aquí aparecerá la información nutricional</string>
+    <string name="ingr">Ingresa un ingrediente</string>
+</resources>
